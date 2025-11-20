@@ -1,0 +1,13 @@
+E:\ООП\ToDoList\ToDoList\obj\Debug\ToDoList.csproj.AssemblyReference.cache
+E:\ООП\ToDoList\ToDoList\obj\Debug\ToDoList.Properties.Resources.resources
+E:\ООП\ToDoList\ToDoList\obj\Debug\ToDoList.csproj.GenerateResource.cache
+E:\ООП\ToDoList\ToDoList\obj\Debug\ToDoList.csproj.CoreCompileInputs.cache
+E:\ООП\ToDoList\ToDoList\bin\Debug\ToDoList.exe.config
+E:\ООП\ToDoList\ToDoList\bin\Debug\ToDoList.exe
+E:\ООП\ToDoList\ToDoList\bin\Debug\ToDoList.pdb
+E:\ООП\ToDoList\ToDoList\bin\Debug\Newtonsoft.Json.dll
+E:\ООП\ToDoList\ToDoList\bin\Debug\Newtonsoft.Json.xml
+E:\ООП\ToDoList\ToDoList\obj\Debug\ToDoList.csproj.Up2Date
+E:\ООП\ToDoList\ToDoList\obj\Debug\ToDoList.exe
+E:\ООП\ToDoList\ToDoList\obj\Debug\ToDoList.pdb
+E:\ООП\ToDoList\ToDoList\obj\Debug\ToDoList.exe.config
